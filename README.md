@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Rachel 👋
 
-<!--
-**LSRachelWang/LSRachelWang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Statistician & Data Analyst with experience in healthcare and research data.
 
-Here are some ideas to get you started:
+I'm currently expanding my skills in **SQL, Python, and Generative AI**, with a focus on applying these tools to data analysis and real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Background
+
+- Healthcare & research data analysis
+- SAS programming and statistical analysis
+- EDC and data management
+- Data quality and data cleaning
+
+### Currently Learning
+
+- SQL
+- Python
+- Generative AI / LLM applications
+
+### Tools
+
+`SAS` `SQL` `Python` `Google Cloud` `Gemini`
